@@ -1,276 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>El Maracas</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;500&display=swap"
-        rel="stylesheet">
+    <title>Tlapalería El Maracas</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="./css/bootstrap.min.css">
-    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="or.css">
 </head>
 
 <body>
-    <nav class="navbar sticky-top p-0">
-        <div class="row container d-flex flex-wrap p-0">
-            <div class="logoo col-12">
-                <a class="logo navbar-brand d-flex align-items-center p-0" href="#inicio">
-                    <img src="logo.png" class="logo-img me-2 p-0">
-                    TLAPALERIA "EL MARACAS"
+
+    <nav class="navbar sticky-top p-0 shadow">
+
+        <div class="container-fluid p-0">
+
+            <div class="logoo text-center d-flex justify-content-center align-items-center py-0">
+                <a class="logo navbar-brand d-flex align-items-center justify-content-center" href="#inicio">
+                    <img src="logo.png" class="logo-img me-3">
+                    <span class="titulo">TLAPALERÍA "EL MARACAS"</span>
                 </a>
             </div>
-            <div class="link col-4 p-5">
-                <a href="#inicio" class="nav-link p-0 ">Inicio</a>
+
+            
+            <div class="barra-menu d-flex justify-content-center flex-wrap">
+
+                <a href="#inicio" class="menu-item">Inicio</a>
+                <a href="#catalogo" class="menu-item">Catálogo</a>
+                <a href="#cotizar" class="menu-item">Cotización</a>
+
             </div>
-            <div class="link col-4 p-5">
-                <a href="#catalogo" class="nav-link p-0">Catálogo</a>
-            </div>
-            <div class="link col-4 p-5">
-                <a href="#cotizar" class="nav-link p-0">Cotización</a>
-            </div>
+
         </div>
     </nav>
+
     <main>
-        <div class="mt-5" id="inicio">
-            <div class="fondo container-fluid p-5">
+
+        <section id="inicio">
+            <div class="fondo container-fluid">
                 <div class="container text-center">
                     <h1>Todo para tu obra en un solo lugar</h1>
                     <p>Calidad, precio y confianza</p>
                 </div>
             </div>
-            <div class="container mt-5 pb-5 d-none d-lg-block">
-                <div class="row">
-                    <div class="col-4">
-                        <div class="card ">
-                            <div class="card-body p-4">
-                                <h2 class="card-title">Quienes somos</h2>
-                                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil eum
-                                    suscipit earum alias, mollitia maxime quaerat sapiente consequuntur, dolores illo
-                                    ipsa
-                                    unde aliquam provident! Doloribus unde eum quas perferendis laudantium!</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-body p-4">
-                                <h2 class="card-title">Que ofrecemos</h2>
-                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum
-                                    voluptatibus commodi perferendis velit, repellendus natus, eos dolorem, quibusdam
-                                    architecto magni nulla atque eius quo ipsum ipsa qui veniam sequi reiciendis.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-body p-4">
-                                <h2 class="card-title">Por qué elegirnos</h2>
-                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus
-                                    veritatis, in vero voluptatem similique aliquam rem, quibusdam reiciendis dolore ad
-                                    obcaecati aliquid quidem nesciunt exercitationem suscipit sit culpa iusto accusamus?
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="container mt-5 pb-5 d-lg-none">
-                <div class="row">
-                    <div class="card mb-3">
-                        <div class="row g-0">
-                            <div class="col">
-                                <div class="card-body">
-                                    <h2 class="card-title">Quienes somos</h2>
-                                    <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. A
-                                        debitis perspiciatis esse amet quaerat nobis dolores explicabo eveniet voluptas
-                                        inventore quia impedit vero nemo, exercitationem officia ipsam aspernatur
-                                        consequatur maiores.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card mb-3">
-                        <div class="row g-0">
-                            <div class="col">
-                                <div class="card-body">
-                                    <h2 class="card-title">Que ofrecemos</h2>
-                                    <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Culpa
-                                        nesciunt pariatur nulla mollitia maxime quisquam dolorem delectus tenetur
-                                        corrupti, quos quasi eveniet laborum, harum blanditiis iusto, beatae quaerat
-                                        placeat non!</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card mb-3">
-                        <div class="row g-0">
-                            <div class="col">
-                                <div class="card-body">
-                                    <h2 class="card-title">Por qué elegirnos</h2>
-                                    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo
-                                        quam porro mollitia aspernatur magnam? Adipisci, nihil porro ea obcaecati
-                                        voluptatum facere architecto aut necessitatibus! Quod quae vero cumque facilis
-                                        repudiandae?</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div id="catalogo">
-            <div class="text-center">
-                <h2 class="p-5">Catálogo</h2>
-            </div>
-            <div class="container d-none d-lg-block">
+        </section>
 
-                <div class="row">
-                    <div class="col-4">
-                        <div class="card">
+        <section class="container mt-5 pb-5">
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card p-4 h-100">
+                        <h2>Quiénes somos</h2>
+                        <p>Somos una tlapalería dedicada a ofrecer materiales de construcción y herramientas de calidad.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card p-4 h-100">
+                        <h2>Qué ofrecemos</h2>
+                        <p>Venta de materiales por mayoreo y menudeo, además de herramientas especializadas.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card p-4 h-100">
+                        <h2>Por qué elegirnos</h2>
+                        <p>Precios accesibles, calidad garantizada y atención personalizada.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="catalogo">
+            <h2 class="text-center p-5">Catálogo</h2>
+
+            <div class="container">
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card text-center h-100">
                             <img src="arena.png" class="card-img-top">
-                            <div class="card-body p-5 text-center">
-                                <h3 class="card-title">Venta de material por mayoreo</h3>
-                                <a href="#" class="btn m-5">Cotizar</a>
+                            <div class="card-body">
+                                <h3>Material por mayoreo</h3>
+                                <a href="#" class="btn mt-3">Cotizar</a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <img src="block.png" class="card-img-top">
-                            <div class="card-body p-5 text-center">
-                                <h3 class="card-title">Venta de material por menudeo</h3>
-                                <a href="#" class="btn m-5">Cotizar</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <img src="martillo.png" class="card-img-top">
-                            <div class="card-body p-5 text-center">
-                                <h3 class="card-title">Venta de Herramientas</h3>
-                                <a href="#" class="btn m-5">Ver catálogo</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
 
-            </div>
-            <div class="container d-lg-none">
-                <div class="card mb-3">
-                    <div class="row g-0">
-                        <div class="col-md-4 img-catalogo">
-                            <img src="arena.png" class="img-fluid rounded-start p-5">
-                        </div>
-                        <div class="mdcard col-md-8">
+                    <div class="col-md-4">
+                        <div class="card text-center h-100">
+                            <img src="block.png" class="card-img-top">
                             <div class="card-body">
-                                <h3 class="card-title">Venta de material por mayoreo</h3>
-                                <a href="#" class="btn m-5">Cotizar</a>
+                                <h3>Material por menudeo</h3>
+                                <a href="#" class="btn mt-3">Cotizar</a>
                             </div>
                         </div>
                     </div>
-                </div>
-                <div class="card mb-3">
-                    <div class="row g-0">
-                        <div class="col-md-4">
-                            <img src="block.png" class="img-fluid rounded-start p-5">
-                        </div>
-                        <div class="mdcard col-md-8">
+
+                    <div class="col-md-4">
+                        <div class="card text-center h-100">
+                            <img src="martillo.png" class="card-img-top">
                             <div class="card-body">
-                                <h3 class="card-title">Venta de material por menudeo</h3>
-                                <a href="#" class="btn m-5">Cotizar</a>
+                                <h3>Herramientas</h3>
+                                <a href="#" class="btn mt-3">Ver catálogo</a>
                             </div>
                         </div>
                     </div>
-                </div>
-                <div class="card mb-3">
-                    <div class="row g-0">
-                        <div class="col-md-4">
-                            <img src="martillo.png" class="img-fluid rounded-start p-5">
-                        </div>
-                        <div class="mdcard col-md-8">
-                            <div class="card-body">
-                                <h3 class="card-title">Venta de Herramientas</h3>
-                                <a href="#" class="btn m-5">Ver catálogo</a>
-                            </div>
-                        </div>
-                    </div>
+
                 </div>
             </div>
-        </div>
-        <div id="cotizar">
+        </section>
+
+        <section id="cotizar" class="mt-5">
             <div class="container">
                 <div class="row justify-content-center m-5">
                     <div class="col-md-6">
-                        <div class="card p-4">
+                        <div class="card p-4 shadow">
                             <h3 class="text-center mb-4">Registro</h3>
+
                             <form>
-                                <div class="mb-3">
-                                    <label class="form-label">Nombre</label>
-                                    <input type="text" class="form-control" placeholder="Escribe tu nombre">
-                                </div>
-                                <div class="mb-3">
-                                    <label class="form-label">Número telefónico</label>
-                                    <input type="tel" class="form-control" placeholder="Teléfono">
-                                </div>
-                                <div class="mb-3">
-                                    <label class="form-label">Que deseas cotizar</label>
-                                    <textarea name="" class="form-control"
-                                        placeholder="Materiales que necesitas"></textarea>
-                                </div>
-                                <div class="d-grid">
-                                    <button type="submit" class="btn">
-                                        Cotizar
-                                    </button>
-                                </div>
+                                <input type="text" class="form-control mb-3" placeholder="Nombre">
+                                <input type="tel" class="form-control mb-3" placeholder="Teléfono">
+                                <textarea class="form-control mb-3" placeholder="¿Qué deseas cotizar?"></textarea>
+                                <button class="btn w-100">Cotizar</button>
                             </form>
+
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </main>
-    <footer class="text-light pt-4 pb-2">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 mb-4 pt-3">
-                    <div class="foot">
-                        <h2>Tlapalería El Maracas</h2>
-                        <p>Todo para tu obra en un solo lugar. Calidad, precio y confianza.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-4 pt-3">
-                    <div class="foot">
-                        <h2>Contacto</h2>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                            class="bi bi-geo-alt mb-2" viewBox="0 0 16 16">
-                            <path
-                                d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10" />
-                            <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
-                        </svg>
-                        <span class="mb-2"> Libres, Puebla</span><br>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                            class="bi bi-telephone mb-2" viewBox="0 0 16 16">
-                            <path
-                                d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
-                        </svg>
-                        <span class="mb-2"> 55 1234 5678</span><br>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                            class="bi bi-clock mb-2" viewBox="0 0 16 16">
-                            <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
-                            <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
-                        </svg>
-                        <span class="mb-2">
-                            Lunes a Sábado: 8:00 - 18:00</span>
-                    </div>
-                </div>
-            </div>
-            <hr class="border-light">
-            <div class="text-center">
-                <small>© 2026 Tlapalería El Maracas - Todos los derechos reservados</small>
-            </div>
-        </div>
-    </footer>
-</body>
+        </section>
 
+    </main>
+
+
+    <footer class="text-light pt-4 pb-3 text-center">
+        <h2>Tlapalería El Maracas</h2>
+        <p>Todo para tu obra en un solo lugar</p>
+        <small>© 2026 Todos los derechos reservados</small>
+    </footer>
+
+</body>
 </html>
